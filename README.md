@@ -1,0 +1,25 @@
+Me: "Ive built a blog!  Will you visit it?"
+
+You: "Whats the url?"
+
+Me: ://localost:5000
+
+You: Bruh ;-;
+
+
+
+***Welcome to localhost blog.***
+You can localhost your own blog with this simple python file and text file system. The application will organize your voice recordings and photos by date to make a mini local diary, a localhost Blog if you will. 
+It supports voice recordings, photos, and you can add diary entries. Diary Entries are Prioritized with them placed at the top. 
+
+This isn’t a blog. At least not in a traditional sense. Only a blog for yourself. 
+A Blog the bot’s won’t scrape, that AI won’t use to train. **It does not require to move files, only state directories you want the app to read**
+
+It functions on a browser with html using **localhost on port: http://127.0.0.1:5000**  
+You can also change the APP.py file at the bottom to change what port it operates on. 
+
+***To Use***
+1. Download the Release, or actually the entire repository works too—as of now there is no release. Frankly it likely doesn't need one.
+2. Open terminal and type: cd "**/Wherever the folder is in your file system**"
+3. To run the python file type in terminal: **python3 app.py**
+4. Open a browser and go to the port the app runs on or whatever you set it to be: **http://127.0.0.1:5000**
