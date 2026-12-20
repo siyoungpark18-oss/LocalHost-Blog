@@ -6,8 +6,7 @@ Me: ://localost:5000
 
 You: Bruh ;-;
 
-<img width="642" height="900" alt="Screenshot 2026-12-20 at 2 47 29 AM" src="https://github.com/user-attachments/assets/7556f154-91d7-4b1f-9f78-aafad86af930" />
-
+<img width="642" height="900" alt="Screenshot 2026-12-20 at 2 49 37 AM" src="https://github.com/user-attachments/assets/a3ee24db-40e0-4d41-a869-8465d4510ef1" />
 
 ***Welcome to localhost blog.***
 You can localhost your own blog with this simple python file and text file system. The application will organize your voice recordings and photos by date to make a mini local diary, a localhost Blog if you will. 
@@ -30,3 +29,7 @@ notes:
 - This was vibecoded. I still like it though
 - This was built in around 30 minutes to an hour, so its rather bare bones. Modify as one wishes.
 - Diary Entries are stored seperately. In fact, I'm not entirely sure how to save them. As of now, Ive (Codex) added a export diary entries button somewhere where you can export your entries as a .txt file.
+
+
+<img width="642" height="900" alt="Screenshot 2026-12-20 at 2 47 29 AM" src="https://github.com/user-attachments/assets/7556f154-91d7-4b1f-9f78-aafad86af930" />
+(The dots indicate voice recordings or diary entries. If there are images/screenshots on that day, it will put a random image there instead.)
