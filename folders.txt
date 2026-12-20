@@ -1,0 +1,10 @@
+# One folder path per line. Subfolders are scanned too.
+/Users/midori/Files/Recordings/Audacity and Voice Memos
+/Users/midori/Desktop/Items
+/Users/midori/Desktop/Wallpapers
+/Users/midori/Desktop/Art
+/Users/midori/Files/Temporary
+/Users/midori/Files/Music
+/Users/midori/Files/Costom Audio Rip
+/Users/midori/Files/Images
+/Users/midori/Files/Projects
