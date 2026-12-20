@@ -6,6 +6,7 @@ Me: ://localost:5000
 
 You: Bruh ;-;
 
+<img width="642" height="900" alt="Screenshot 2026-12-20 at 2 47 29 AM" src="https://github.com/user-attachments/assets/7556f154-91d7-4b1f-9f78-aafad86af930" />
 
 
 ***Welcome to localhost blog.***
